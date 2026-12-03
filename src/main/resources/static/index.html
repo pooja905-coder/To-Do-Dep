@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>My Todo List</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="app">
+        <h1>My tasks</h1>
+        <p id="summary" class="summary"></p>
+
+        <form id="todo-form" class="todo-form">
+            <input type="hidden" id="todo-id">
+            <input type="text" id="title" placeholder="What needs to be done?" maxlength="100" required>
+            <input type="text" id="description" placeholder="Details (optional)" maxlength="250">
+            <div class="form-buttons">
+                <button type="submit" id="save-btn" class="btn primary">Add task</button>
+                <button type="button" id="cancel-btn" class="btn" hidden>Cancel</button>
+            </div>
+        </form>
+
+        <p id="message" class="message" hidden></p>
+
+        <ul id="todo-list" class="todo-list"></ul>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
